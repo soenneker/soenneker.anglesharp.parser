@@ -50,7 +50,7 @@
 
     <ItemGroup>
         <PackageReference Include="AngleSharp" Version="1.11.0" />
-        <PackageReference Include="Soenneker.Dictionaries.SingletonKeys" Version="11.0.207" />
+        <PackageReference Include="Soenneker.Dictionaries.SingletonKeys" Version="11.0.208" />
     </ItemGroup>
 
     <ItemGroup>
